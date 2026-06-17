@@ -1,0 +1,7 @@
+env/
+Data/
+Stored_Data/
+*.csv
+*.xls
+*.pdf
+.Rproj.user
